@@ -12,7 +12,7 @@ actix-web = { version = "^4.21.0",  features = [ "cookies", "secure-cookies", "m
 
 # Serialization: convert things from/to JSON
 serde = { version = "^1.0.229", features = ["derive"] }
-serde_json = "^1.0.154"
+serde_json = "^1.0.157"
 
 # Parse URLs into values
 url = { version = "^2.5.9", features = ["serde"] }
