@@ -27,13 +27,13 @@ hyper-util = { version = "^0.1.22", features = ["http2"] }
 hyper-hickory = { version = "^0.8.0", features = ["tokio"] }
 http-body-util = "^0.1.5"
 # thiserror 1.0.37 includes nightly-only `provide_any` rust feature
-thiserror = "=2.0.24"
+thiserror = "=2.0.27"
 
 # Static analysis
 no-panic = "^0.1.38"
 
 # Async handling, mutex
-tokio = "^1.55.0"
+tokio = "^1.55.1"
 
 [profile.release]
 opt-level = "z"     # Optimize for size. This app is not performance-sensitive, but downloaded often.
