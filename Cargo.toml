@@ -8,7 +8,7 @@ edition = "2021"
 
 [dependencies]
 # Main HTTP framework, used to configure routing and set up aqn HTTP server
-actix-web = { version = "^4.25.1",  features = [ "cookies", "secure-cookies", "macros", "rustls", "compress-brotli", "compress-gzip" ], default-features = false }
+actix-web = { version = "^4.25.2",  features = [ "cookies", "secure-cookies", "macros", "rustls", "compress-brotli", "compress-gzip" ], default-features = false }
 
 # Serialization: convert things from/to JSON
 serde = { version = "^1.0.229", features = ["derive"] }
@@ -23,7 +23,7 @@ chrono = "^0.4.46"
 
 # HTTP Client
 hyper = { version = "^1.13.1", features = ["full"] }
-hyper-util = { version = "^0.1.22", features = ["http2"] }
+hyper-util = { version = "^0.1.23", features = ["http2"] }
 hyper-hickory = { version = "^0.8.0", features = ["tokio"] }
 http-body-util = "^0.1.5"
 # thiserror 1.0.37 includes nightly-only `provide_any` rust feature
