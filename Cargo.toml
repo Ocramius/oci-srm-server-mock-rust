@@ -12,13 +12,13 @@ actix-web = { version = "^4.25.2",  features = [ "cookies", "secure-cookies", "m
 
 # Serialization: convert things from/to JSON
 serde = { version = "^1.0.229", features = ["derive"] }
-serde_json = "^1.0.157"
+serde_json = "^1.0.158"
 
 # Parse URLs into values
 url = { version = "^2.5.9", features = ["serde"] }
 urlencoding = "^2.1.3"
 
-uuid = { version = "^1.30.0", features = ["serde", "v4"] }
+uuid = { version = "^1.30.1", features = ["serde", "v4"] }
 chrono = "^0.4.46"
 
 # HTTP Client
@@ -27,7 +27,7 @@ hyper-util = { version = "^0.1.23", features = ["http2"] }
 hyper-hickory = { version = "^0.8.0", features = ["tokio"] }
 http-body-util = "^0.1.5"
 # thiserror 1.0.37 includes nightly-only `provide_any` rust feature
-thiserror = "=2.0.27"
+thiserror = "=2.0.28"
 
 # Static analysis
 no-panic = "^0.1.38"
